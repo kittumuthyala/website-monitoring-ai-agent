@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Local database and history
+monitoring.db
+monitoring_history.json
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
